@@ -495,6 +495,7 @@ require_once "includes/home_data.php";
             <li><a href="#services">Services</a></li>
             <li><a href="#pricing">Pricing</a></li>
             <li><a href="#team">Team</a></li>
+            <li><a href="admin/index.php">Admin</li>
           </ul>
         </div>
         <div class="footer-col">
